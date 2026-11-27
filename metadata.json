@@ -1,0 +1,8 @@
+{
+  "name": "CARROM X",
+  "description": "Professional Carrom Pool Tournament Management Platform with manual bKash/Nagad payment verification, server-side lottery draws, and single-elimination bracket management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
